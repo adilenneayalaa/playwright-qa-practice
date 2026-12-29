@@ -57,7 +57,7 @@ test('POST should create a comment', async ({request}) => {
             postId: 1
         }
     })
-    expect(response.status()).toBe(999)
+    expect(response.status()).toBe(201)
 
     const body = await response.json()
     expect(body.email).toBe('adilenne@email.com')
